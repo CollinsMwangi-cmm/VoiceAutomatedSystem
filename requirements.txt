@@ -1,3 +1,10 @@
 pyttsx3
 google-generativeai
-speech_recognition  \azaa\
+speechrecognition
+requests
+dotenv
+pyaudio
+numpy
+spotipy
+ollama
+openwakeword
